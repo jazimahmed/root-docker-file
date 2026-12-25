@@ -21,3 +21,5 @@ This repository is a minimal deployment test fixture with the Dockerfile at the 
 - Build/runtime marker: `TASK406_ROOT_DOCKERFILE`
 
 Follow-up commit verification: `TASK406_ROOT_DOCKERFILE_TEST_COMMIT`
+
+Second follow-up commit verification: `TASK406_ROOT_DOCKERFILE_TEST_COMMIT_2`
