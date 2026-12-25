@@ -27,3 +27,5 @@ Second follow-up commit verification: `TASK406_ROOT_DOCKERFILE_TEST_COMMIT_2`
 Third follow-up commit verification: `TASK406_ROOT_DOCKERFILE_TEST_COMMIT_3`
 
 Fourth follow-up commit verification: `TASK406_ROOT_DOCKERFILE_TEST_COMMIT_4`
+
+Fifth follow-up commit verification: `TASK406_ROOT_DOCKERFILE_TEST_COMMIT_5`
